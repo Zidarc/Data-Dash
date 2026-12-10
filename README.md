@@ -1,34 +1,35 @@
 # Data-Dash
 
-**Data-Dash** is a data analytics and visualization project that focuses on cleaning, structuring, and presenting multi-source datasets using **Power BI** and **Excel**.  
-The project provides interactive dashboards to explore sales trends, music genre performance, and regional metrics.
+A Power BI report on a music store dataset, covering sales, genres, artists, employees and customer countries.
 
----
+## What is inside
 
-## ✨ Features
-- Cleaned and transformed multiple Excel datasets for structured analysis.
-- Built **5+ interactive Power BI dashboards**.
-- Comparative insights across sales, genres, and regional performance.
-- Presented findings to an audience of 50+ stakeholders.
+- `PowerBI-team22.pbix`: the report
+  - **Sales Over View**: total sales, sales over time, by genre and by media type
+  - **Page 2**: tracks by number of playlist entries, artists by number of albums
+  - **Page 3**: invoice totals by employee, customers by country group
+  - **Team Page**
+- `Data-Set/`: 11 Excel files (album, artist, customer, employee, genre, invoice, invoice_line, media_type, playlist, playlist_track, track)
 
----
+## Tech stack
 
-## 🛠️ Tech Stack
-- **Power BI**  
-- **Microsoft Excel**
+- Power BI
+- Microsoft Excel
 
----
+## How to open
 
-## 🚀 Getting Started
-1. Clone the repository:  
-   ```bash
+1. Clone the repository:
+   ```powershell
    git clone https://github.com/Zidarc/Data-Dash.git
-2. Open the .pbix file in Power BI
-
+   ```
+2. Open `PowerBI-team22.pbix` in Power BI Desktop.
 
 ## Team
-- Ali Hussain  
+
+- Ali Hussain
 - Hatim Mustafa
 - Asad Majeed
----
-   
+
+## License
+
+MIT, see [LICENSE](LICENSE).
